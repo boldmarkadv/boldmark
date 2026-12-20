@@ -8,8 +8,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          git mv index-small.html index.html
+          sed -i 's/Marketing@boldmark-adv\.com/marketing@boldmarkproduction.com/g; s/marketing@boldmark-adv\.com/marketing@boldmarkproduction.com/g' index.html
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Rename index-small.html to index.html"
+          git add index.html
+          git commit -m "Update email to marketing@boldmarkproduction.com"
           git push
