@@ -750,7 +750,7 @@ footer{padding:0 0 40px}
           <ul>
             <li class="plain" data-ar="المكتب: 11 شارع هارون، الدقي، مصر" data-en="Office: 11 Haroun St, Dokki, Egypt">المكتب: 11 شارع هارون، الدقي، مصر</li>
             <li class="plain" data-ar="المصنع: المنطقة الصناعية بالبراجيل" data-en="Factory: El Barageel Industrial Zone">المصنع: المنطقة الصناعية بالبراجيل</li>
-            <li><a class="ltr" href="mailto:Marketing@boldmark-adv.com">Marketing@boldmark-adv.com</a></li>
+            <li><a class="ltr" href="mailto:marketing@boldmarkproduction.com">marketing@boldmarkproduction.com</a></li>
             <li><a class="ltr" href="tel:+201080061222">(+20) 01080061222</a></li>
             <li class="plain" data-ar="الأحد – الخميس: 10 صباحًا – 6 مساءً" data-en="Sunday – Thursday: 10:00 – 18:00">الأحد – الخميس: 10 صباحًا – 6 مساءً</li>
           </ul>
@@ -923,7 +923,7 @@ document.getElementById("quoteForm").addEventListener("submit", function(e){
 document.getElementById("mailBtn").addEventListener("click", function(){
   if(!validate()) return;
   var subject = lang === "ar" ? "طلب عرض سعر — Bold Mark Advertising" : "Quote Request — Bold Mark Advertising";
-  window.location.href = "mailto:Marketing@boldmark-adv.com?subject=" +
+  window.location.href = "mailto:marketing@boldmarkproduction.com?subject=" +
     encodeURIComponent(subject) + "&body=" + encodeURIComponent(buildMessage());
 });
 ["name","phone"].forEach(function(id){
